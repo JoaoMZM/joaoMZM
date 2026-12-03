@@ -24,7 +24,7 @@
 **Linguagens**
 <div>
   <div align="left">
-  <img src="https://skillicons.dev/icons?i=js,dart,python,java,html,css" />
+  <img src="https://skillicons.dev/icons?i=js,dart,html,css" />
 </div>
 </div>
 
@@ -35,10 +35,6 @@
 </div>
 </div>
 
-**Ferramentas**
-<div>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,js&theme=dark&perline=3" />
-</div>
 
 ## 📂 Projetos em destaque
 
